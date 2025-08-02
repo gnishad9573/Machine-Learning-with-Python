@@ -1,0 +1,19 @@
+# Core ML and Data Science Libraries
+numpy>=1.21.0
+pandas>=1.3.0
+scikit-learn>=1.0.0
+
+# Natural Language Processing
+nltk>=3.7
+
+# Progress Bars and Utilities
+tqdm>=4.62.0
+
+# Optional: Enhanced Features
+# sentence-transformers>=2.2.0  # For advanced embeddings (uncomment if needed)
+# spacy>=3.4.0  # For advanced NLP (uncomment if needed)
+
+# Development and Testing (optional)
+# pytest>=6.0.0
+# jupyter>=1.0.0
+# matplotlib>=3.5.0  # For visualization
